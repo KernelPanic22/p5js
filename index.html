@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Sketch</title>
+
+    <link rel="stylesheet" type="text/css" href="style.css" />
+
+    <script src="https://cdn.jsdelivr.net/gh/ffd8/xyscopejs/xyscope.js"></script>
+    <script src="libraries/p5.min.js"></script>
+    <script src="libraries/p5.scaler.js"></script>
+    <script src="libraries/p5.sound.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/textmode.js@latest/dist/textmode.umd.js"></script>
+  </head>
+
+  <body>
+    <!-- <script src="p5js/sketch.js"></script> -->
+    <script src="p5js/textmode.js"></script>
+    <div class="wrapper">
+      <header class="header" id="header"><h1>hallo</h1></header>
+      <article class="content">
+        <h1>Using negative space</h1>
+        <p>
+          This example uses line-based positioning, to position the header and
+          footer, stretching them across the grid.
+        </p>
+
+        <p>
+          By making the content span a number of rows, we can then space the
+          blocks out next to that content. Each in their own row.
+        </p>
+
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque
+          eget risus nec tellus pellentesque rutrum aliquam id felis. Curabitur
+          quis hendrerit augue. Vestibulum ante ipsum primis in faucibus orci
+          luctus et ultrices posuere cubilia curae; Cras dapibus eleifend enim
+          sit amet congue. Duis et dignissim massa. Etiam facilisis dui urna, et
+          pharetra tortor euismod vitae. Donec pulvinar nibh ut dictum placerat.
+          Fusce consectetur aliquam ex, sed ullamcorper risus semper ut. Etiam
+          finibus sem in tempor consectetur. Mauris sodales quis quam ut
+          venenatis. Integer id orci a nisi mattis fermentum. Quisque at
+          lobortis ligula. Donec tempor vestibulum nisi, id malesuada mauris
+          consectetur et. In sodales auctor lorem, a accumsan massa volutpat a.
+          Integer gravida maximus mi, elementum porta lacus ultricies venenatis.
+          Sed aliquet urna nisi, sed dignissim lorem ultricies nec. Etiam luctus
+          neque eget nunc condimentum, quis cursus dolor pretium. Donec
+          condimentum mi massa, in rhoncus diam finibus quis. Duis at malesuada
+          dolor, ac porta ligula. Praesent mauris diam, imperdiet tincidunt
+          interdum commodo, pellentesque at justo. Vestibulum ante ipsum primis
+          in faucibus orci luctus et ultrices posuere cubilia curae; Phasellus
+          augue turpis, tristique at est vitae, pellentesque vestibulum arcu.
+          Nulla facilisi. In in sollicitudin enim. Suspendisse aliquet porttitor
+          lorem vitae cursus. Duis vel ipsum nec leo molestie dignissim at id
+          urna. Ut maximus enim diam, at pulvinar libero suscipit quis. Nunc
+          molestie sem a scelerisque tincidunt. Proin quis massa vitae nibh
+          interdum aliquam non at augue. Praesent posuere odio et lectus
+          venenatis imperdiet. Pellentesque non nibh id nibh malesuada laoreet.
+          Donec consectetur, justo ac semper rhoncus, tortor risus finibus nisi,
+          ac tempor velit dui faucibus arcu. Nam elementum mauris eu est
+          rhoncus, sed iaculis nulla sagittis. Sed et ligula nec urna suscipit
+          accumsan in euismod nunc. In convallis a ipsum nec pharetra.
+          Vestibulum ut dolor nec metus egestas mattis. Vivamus in nunc at urna
+          bibendum semper rhoncus sed nisi. Nunc placerat lectus a rhoncus
+          lacinia. Vestibulum elit elit, facilisis sit amet pulvinar sit amet,
+          fringilla eget est. Duis pretium quam tortor, eget tempus tellus
+          tempor eu. Aliquam ultrices erat vitae ipsum mollis molestie.
+          Curabitur non interdum sem. In tristique luctus vulputate. Aliquam
+          erat volutpat. In feugiat eu nibh a pulvinar. Pellentesque nec maximus
+          felis. Donec nec justo porta, faucibus orci non, semper orci. Nulla
+          nunc lorem, ultricies eget egestas pretium, fermentum sit amet odio.
+          Nulla molestie leo elementum pellentesque tincidunt. Duis in iaculis
+          diam. Nulla a aliquam velit, sit amet tempus felis. Cras ac dignissim
+          purus. Maecenas iaculis gravida pretium. Aliquam egestas, nisi sed
+          ultricies vehicula, eros orci facilisis leo, id tristique elit nisi
+          nec nulla. Praesent vitae laoreet metus. Mauris ultrices erat ipsum,
+          quis iaculis felis suscipit at. Duis vel mi efficitur, varius erat et,
+          faucibus nisl. Sed faucibus auctor nulla, in tempor ex condimentum id.
+          Mauris gravida justo erat, eu mattis dolor pharetra aliquet. Curabitur
+          fringilla in leo et maximus. Praesent fermentum blandit sapien vel
+          varius. Nullam euismod lorem vitae suscipit dapibus. Pellentesque
+          efficitur molestie rutrum. Fusce a bibendum lectus. Interdum et
+          malesuada fames ac ante ipsum primis in faucibus. Vivamus iaculis arcu
+          sed magna rhoncus auctor vel quis purus. Integer in placerat massa.
+          Proin id odio et nisl tristique luctus in eget felis. Pellentesque in
+          efficitur arcu. Donec et massa mi. Curabitur ac enim elit. Vestibulum
+          ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia
+          curae; Fusce eget nibh nec quam posuere sollicitudin at nec massa. Nam
+          ut tortor elit. Donec ornare ex ac tortor commodo feugiat. Nullam
+          venenatis vitae eros a luctus. Donec eu metus iaculis, bibendum augue
+          vel, fermentum diam. Curabitur nunc massa, placerat vel mi et,
+          eleifend gravida quam. In ut sagittis sem. Maecenas suscipit pretium
+          augue quis commodo. Integer egestas blandit egestas. Cras interdum,
+          ipsum sed convallis pellentesque, ipsum metus sodales eros, a egestas
+          ex mi eget purus. Nullam molestie tempus leo, vel semper lacus gravida
+          id. Aliquam ornare rhoncus ante, sit amet viverra nisi accumsan sed.
+          Cras et dignissim ante, at tempus leo. Ut sit amet erat in diam
+          feugiat lobortis. Phasellus at gravida ante. Quisque sit amet
+          sollicitudin urna. Aliquam vitae dignissim augue. Aliquam turpis
+          purus, iaculis vel tincidunt a, gravida ut neque. Sed semper magna
+          quis eros fringilla posuere. Praesent tincidunt ac risus sed mattis.
+          Quisque ultrices est nec elit sagittis condimentum. Mauris
+          pellentesque sapien ac elit maximus, aliquet aliquam tellus dignissim.
+          Duis vel sapien mattis erat dignissim volutpat. Nullam tortor dui,
+          gravida id lectus at, elementum iaculis felis. Maecenas vehicula vitae
+          justo a pharetra. Mauris pellentesque nulla vitae augue vehicula
+          eleifend. Nulla facilisi. Donec nec nisi lacus. Mauris eleifend magna
+          purus, eu auctor mauris vulputate et. Sed commodo arcu risus, nec
+          pulvinar elit fermentum ut. Fusce vel sem et elit facilisis fringilla
+          et varius odio. Cras ullamcorper nec metus eu lacinia. Suspendisse
+          fermentum est viverra dolor suscipit accumsan. Maecenas vel enim non
+          velit dictum scelerisque eget sed turpis. Sed euismod felis libero, ut
+          gravida elit ullamcorper eget. Donec dignissim condimentum magna, sed
+          gravida massa bibendum vitae. Nam in libero eget est iaculis aliquam
+          vitae eget justo. Nunc posuere consequat augue quis pellentesque.
+          Pellentesque vehicula, ante posuere finibus efficitur, leo nisl
+          iaculis magna, lacinia molestie nisl dui at felis. Sed elementum non
+          libero sit amet lobortis. Vestibulum sed congue urna. Phasellus
+          porttitor, mi eu placerat facilisis, ligula lacus sodales enim, ac
+          ultricies nunc ante vel purus. Suspendisse vel vestibulum ligula.
+          Curabitur felis massa, fermentum non posuere quis, cursus ut ligula.
+          Nunc sed libero eget leo porta facilisis. Sed semper sodales laoreet.
+          Sed eu felis purus. Mauris tortor dolor, malesuada sit amet interdum
+          in, facilisis non orci. Integer in libero non lectus luctus pharetra
+          sit amet eget sapien. Vivamus cursus venenatis lacus non egestas.
+          Maecenas ac consectetur nisi. Proin venenatis vestibulum scelerisque.
+          Sed placerat sem nisl, sed lacinia quam tempor sed. Etiam nunc ipsum,
+          scelerisque vitae varius vitae, eleifend non velit. Nulla quis turpis
+          quis dui eleifend iaculis. Cras ac libero ultricies, varius neque sed,
+          volutpat magna. Donec non elit laoreet, tempus nisi eu, cursus ligula.
+          Etiam rhoncus ultricies urna luctus efficitur. Nullam in imperdiet
+          ante. Donec sagittis odio id orci ultricies ultrices. Quisque vehicula
+          molestie tortor, sed dignissim dolor dignissim eget. Mauris ac diam a
+          enim ultrices vehicula. Lorem ipsum dolor sit amet, consectetur
+          adipiscing elit. Aliquam eu hendrerit mi. Pellentesque at lectus enim.
+          Pellentesque lacinia hendrerit ligula, dictum accumsan lectus
+          fringilla sed. Phasellus consectetur eu lorem sit amet maximus. Nullam
+          orci justo, lobortis auctor fermentum bibendum, congue at lacus.
+          Praesent finibus convallis arcu vestibulum venenatis. Fusce tellus
+          dui, ornare vitae dolor sed, malesuada lacinia dolor. Vivamus
+          tristique dolor vitae leo sodales, a pulvinar erat accumsan. Duis
+          venenatis risus id laoreet ornare. Nullam eleifend lobortis malesuada.
+          Maecenas at justo posuere, bibendum purus at, lacinia nisl. Curabitur
+          imperdiet congue odio. Sed convallis turpis vitae mattis ullamcorper.
+          Nullam eget pellentesque eros, id egestas dolor. Curabitur nunc justo,
+          sollicitudin ut lacus non, tincidunt vehicula augue. In elit nibh,
+          consectetur at ligula nec, consequat suscipit nisi. Curabitur ut porta
+          sem, quis convallis ipsum. Vivamus enim eros, ultrices in urna in,
+          blandit pulvinar augue. Sed cursus vel mauris vitae sodales.
+          Vestibulum eget vehicula odio. Donec a mi velit. Sed et augue urna.
+          Mauris gravida ligula ac tortor feugiat varius. Quisque dignissim
+          lorem metus. Cras eros nulla, vulputate eu nulla vel, porta commodo
+          lectus. Ut id vulputate arcu. Sed blandit, diam at luctus efficitur,
+          diam ante volutpat libero, sed elementum erat turpis vitae justo.
+          Aliquam vel dolor ante. Phasellus libero nunc, aliquet et placerat
+          vitae, ultrices non quam. Sed mollis cursus finibus. Suspendisse vitae
+          augue lectus. In iaculis magna vitae sem pretium sagittis. Maecenas in
+          aliquam urna, quis pharetra urna. Integer ullamcorper risus vitae
+          dolor auctor suscipit. Duis ut mi non felis tempor venenatis. Mauris
+          vel fermentum tortor. Praesent at eleifend quam. In cursus est vel
+          nunc fringilla, viverra tempor nibh suscipit. Curabitur quis aliquam
+          sem. Ut a accumsan diam. Integer porta eu metus sed dignissim. Sed
+          porttitor maximus nulla, vitae sollicitudin ex. Mauris tincidunt massa
+          sed nisl commodo commodo. Sed quam dolor, lacinia vitae lacinia non,
+          congue pellentesque diam. Pellentesque tempor, leo vel tristique
+          suscipit, turpis justo semper ante, ut iaculis eros dui nec nibh.
+          Donec non urna sit amet velit ullamcorper malesuada. Proin massa
+          tellus, mollis nec nibh a, ullamcorper vehicula nisi. In tincidunt
+          felis nec tellus luctus, vitae pharetra felis lacinia. Nulla facilisi.
+          Donec sapien tellus, tempor quis nisi vel, consectetur pulvinar
+          mauris. Proin non posuere justo. Nulla ornare maximus rhoncus. Ut
+          accumsan aliquam erat vitae euismod. Maecenas eu malesuada ligula.
+          Vivamus hendrerit lacus dictum, mollis erat sodales, aliquet tortor.
+          Fusce ornare magna sed purus fermentum, pulvinar eleifend nulla
+          pretium. Aliquam non dui at sapien blandit eleifend. Sed ultrices,
+          lorem in facilisis posuere, dui neque commodo arcu, a blandit tortor
+          magna nec quam. Donec rhoncus dictum libero, eu viverra turpis varius
+          sit amet. Etiam porttitor diam eu viverra sodales. Aenean dapibus, est
+          sed congue elementum, nibh ligula rhoncus ligula, quis ullamcorper
+          turpis neque vitae enim. Donec lacinia, massa at tristique lobortis,
+          tortor arcu molestie nisl, in rhoncus ipsum neque et elit. Cras non
+          tellus vel nulla malesuada laoreet non at turpis. In placerat maximus
+          turpis, et commodo ligula iaculis eget. Quisque nec orci at nulla
+          placerat consequat eget efficitur nisl. Nam vel suscipit erat.
+          Maecenas nec risus sem. Fusce id rutrum ante, quis fringilla neque.
+          Vestibulum ante ipsum primis in faucibus orci luctus et ultrices
+          posuere cubilia curae; Proin venenatis, felis in luctus placerat, sem
+          libero lacinia sem, sed ornare enim tellus ut orci. Etiam congue
+          finibus ipsum, nec malesuada nibh vulputate ut. Cras pharetra nulla
+          sit amet nisl vehicula sollicitudin. Aliquam semper aliquam massa.
+          Nunc porttitor urna vitae risus rutrum molestie. Maecenas at nunc id
+          arcu interdum vulputate non vitae ante. Proin a pulvinar arcu, et
+          elementum mauris. Integer fringilla purus nec ullamcorper convallis.
+          Mauris eu justo dapibus, dictum nisl a, sagittis dolor. Fusce
+          fringilla quis ante sed ultrices. In hac habitasse platea dictumst.
+          Pellentesque eleifend, enim vitae fringilla porta, leo diam sodales
+          eros, et gravida nibh elit gravida mi. Mauris sed augue iaculis,
+          hendrerit velit id, porttitor sapien. Ut sit amet sapien tellus. Sed
+          imperdiet justo sit amet lectus ullamcorper venenatis. Donec sit amet
+          neque urna. Morbi congue venenatis nisi et cursus. Integer dictum
+          nulla in urna hendrerit, at volutpat nisl tincidunt. Aenean sagittis
+          sapien sit amet lectus efficitur, eget pellentesque felis fringilla.
+          Nam lacinia porta vestibulum. Phasellus fringilla tortor et urna
+          pharetra, et bibendum augue condimentum. Donec in ex non quam interdum
+          pharetra. Nullam commodo feugiat arcu nec ornare. Aenean suscipit
+          tortor vitae mi tempus cursus. Sed volutpat nisi et gravida rutrum.
+          Donec sit amet mollis lectus. Maecenas eget aliquam orci. Duis a
+          rutrum justo, in semper elit. Aenean justo felis, tempor non nisi id,
+          mollis sodales nisl. Integer in mauris sapien. Proin vel erat et nibh
+          dapibus eleifend eget in ex. Fusce eget lobortis ligula, at
+          condimentum risus. Curabitur efficitur et risus sit amet viverra.
+          Vivamus ut interdum ex. Mauris sodales commodo facilisis. Cras congue,
+          nulla eget convallis lobortis, dolor tellus scelerisque arcu, vel
+          placerat sapien purus in neque.
+        </p>
+      </article>
+
+      <div class="block-a">Block A</div>
+      <div class="block-b">Block B</div>
+      <div class="block-c">Block C</div>
+      <footer class="footer">My footer</footer>
+    </div>
+  </body>
+</html>
